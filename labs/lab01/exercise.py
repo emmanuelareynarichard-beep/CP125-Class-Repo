@@ -1,5 +1,12 @@
-temps = [30, 32, 31, 35]
+morning = ["Ali", "Sara"]
+evening = ["Abu"]
+everyone = morning + evening
+print(everyone)
+print(morning)
 
-for i in range(len(temps) - 1):
-    if temps[i + 1] > temps[i]:
-        print("Day", i + 1, "was warmer than day", i)
+seats = [0] * 5
+print(seats)
+
+print("Abu" in everyone)
+print("Siti" in everyone)
+print("Siti" not in everyone)
