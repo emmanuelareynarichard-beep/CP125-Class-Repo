@@ -44,3 +44,18 @@ print(get_dry_spells([1, 2]))
 print(find_longest_dry_spell([1, 2]))
 
 #exercise 8 : Personal Bests
+def find_personal_bests(seconds):
+    if len(seconds)==0:
+         return []
+    personal_best_list = [0]
+    personal_best = seconds[0]
+    for item in range(len(seconds)):
+        if seconds[item]<personal_best:
+             personal_best_list.append(item)
+             personal_best = seconds[item]
+    return personal_best_list
+
+print(find_personal_bests([60, 50, 55, 52]))
+print(find_personal_bests([60, 58, 59, 55, 55, 57]))
+print(find_personal_bests([50, 52, 54]))
+print(find_personal_bests([]))
